@@ -1,10 +1,18 @@
 {
-  "version": "0.3.11",
-  "date": "2026-11-23",
+  "version": "0.3.12",
+  "date": "2026-11-30",
   "mac": "https://github.com/michahenn/balance-crm-releases/raw/main/download/Balance-CRM-macOS.dmg",
   "windows": "https://github.com/michahenn/balance-crm-releases/raw/main/download/Balance-CRM-Windows-Setup.exe",
   "page": "https://github.com/michahenn/balance-crm-releases/",
   "changelog": [
+    {
+      "version": "0.3.12",
+      "date": "2026-11-30",
+      "items": [
+        "iPad: Links, Anrufen, WhatsApp und Mail öffnen wieder; Updates nur über TestFlight",
+        "iPad: „Alle auswählen“ immer sichtbar, Auswahlleiste mit „Löschen …“ immer erreichbar"
+      ]
+    },
     {
       "version": "0.3.11",
       "date": "2026-11-23",

@@ -2,7 +2,7 @@
 
 Lokales, verschlüsseltes Kunden-CRM für dein doTERRA-Business. Alle Daten bleiben auf deinem Rechner.
 
-## Herunterladen – aktuelle Version 0.3.11
+## Herunterladen – aktuelle Version 0.3.12
 
 | System | Download |
 |---|---|
@@ -10,6 +10,11 @@ Lokales, verschlüsseltes Kunden-CRM für dein doTERRA-Business. Alle Daten blei
 | **Windows** 10 / 11 | [Balance-CRM-Windows-Setup.exe](https://github.com/michahenn/balance-crm-releases/raw/main/download/Balance-CRM-Windows-Setup.exe) |
 
 Die Links zeigen immer auf die neueste Version.
+
+## Neu in 0.3.12
+
+- **iPad:** Links, Anrufen, WhatsApp und Mail öffnen wieder. Updates kommen dort über TestFlight.
+- **iPad:** „Alle auswählen“ ist immer sichtbar, „Löschen …“ in der Auswahlleiste immer erreichbar.
 
 ## Neu in 0.3.11
 
