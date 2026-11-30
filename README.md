@@ -2,7 +2,7 @@
 
 Lokales, verschlüsseltes Kunden-CRM für dein doTERRA-Business. Alle Daten bleiben auf deinem Rechner.
 
-## Herunterladen – aktuelle Version 0.3.12
+## Herunterladen – aktuelle Version 0.3.14
 
 | System | Download |
 |---|---|
@@ -10,6 +10,11 @@ Lokales, verschlüsseltes Kunden-CRM für dein doTERRA-Business. Alle Daten blei
 | **Windows** 10 / 11 | [Balance-CRM-Windows-Setup.exe](https://github.com/michahenn/balance-crm-releases/raw/main/download/Balance-CRM-Windows-Setup.exe) |
 
 Die Links zeigen immer auf die neueste Version.
+
+## Neu in 0.3.14
+
+- **Handbuch aktualisiert:** neues Kapitel „Balance CRM auf dem iPad“, Massenlöschen, Enroller/Sponsor mit Namen und Verknüpfung, Reiter „Eingeschrieben“.
+- **iPad (seit 0.3.12/0.3.13):** Links öffnen wieder, „Alle auswählen“ und „Löschen …“ immer erreichbar, Listen reichen bis unten.
 
 ## Neu in 0.3.12
 
