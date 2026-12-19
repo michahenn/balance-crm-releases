@@ -2,7 +2,7 @@
 
 Lokales, verschlüsseltes Kunden-CRM für dein doTERRA-Business. Alle Daten bleiben auf deinem Rechner.
 
-## Herunterladen – aktuelle Version 0.3.16
+## Herunterladen – aktuelle Version 0.3.18
 
 | System | Download |
 |---|---|
@@ -10,6 +10,11 @@ Lokales, verschlüsseltes Kunden-CRM für dein doTERRA-Business. Alle Daten blei
 | **Windows** 10 / 11 | [Balance-CRM-Windows-Setup.exe](https://github.com/michahenn/balance-crm-releases/raw/main/download/Balance-CRM-Windows-Setup.exe) |
 
 Die Links zeigen immer auf die neueste Version.
+
+## Neu in 0.3.18
+
+- **Neues Design für die ganze App** in Hell und Dunkel, mit sanften Übergängen und gedämpften Hinweisfarben.
+- **Rank Tracker:** Qualifier ohne Werte erscheinen grau; ehrlicher Hinweis, wenn das Ziel nur über den eingetragenen Rang erreicht ist.
 
 ## Neu in 0.3.16
 
