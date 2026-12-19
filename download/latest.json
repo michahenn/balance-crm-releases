@@ -1,10 +1,18 @@
 {
-  "version": "0.3.14",
-  "date": "2026-11-30",
+  "version": "0.3.15",
+  "date": "2026-12-19",
   "mac": "https://github.com/michahenn/balance-crm-releases/raw/main/download/Balance-CRM-macOS.dmg",
   "windows": "https://github.com/michahenn/balance-crm-releases/raw/main/download/Balance-CRM-Windows-Setup.exe",
   "page": "https://github.com/michahenn/balance-crm-releases/",
   "changelog": [
+    {
+      "version": "0.3.15",
+      "date": "2026-12-19",
+      "items": [
+        "„Passwort vergessen?“ auf dem Sperrbildschirm: Neu beginnen mit leerer Datenbank – die alte wird verschlüsselt zurückgelegt, nicht gelöscht",
+        "Beim Festlegen des Passworts bieten iPad und Mac an, es im Schlüsselbund zu speichern"
+      ]
+    },
     {
       "version": "0.3.14",
       "date": "2026-11-30",
